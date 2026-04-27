@@ -1,0 +1,5 @@
+# GitHub Pages (cartella /docs): tema Markdown → HTML leggibile nel browser
+theme: minima
+title: AllegraMente — Legal
+description: Privacy policy for AllegraMente (Android)
+markdown: kramdown
