@@ -7,7 +7,7 @@ permalink: /privacy-android/
 # AllegraMente (Android) — Privacy Policy / Informativa sulla privacy
 
 **Platform:** Google Play · **App ID:** `com.allegramente.app`  
-**Last updated / Ultimo aggiornamento:** April 2026
+**Last updated / Ultimo aggiornamento:** May 2026
 
 This document is the **Android-specific** privacy notice. A separate notice may apply to other platforms.
 
@@ -21,11 +21,16 @@ AllegraMente (“we”, “our”, or “us”) respects your privacy. This Priv
 
 ### Information stored on your device
 
-AllegraMente is designed to work **fully offline**. Your data is stored **only on your device**, using local storage (**SQLite** via the Drift library):
+AllegraMente is designed to work **fully offline**. Your data is stored **only on your device**, using local storage (**SQLite** via the Drift library and device **SharedPreferences**):
 
-- Profile information you enter (such as display name and avatar preference)
+- Profile information you enter (such as display name, avatar preference, and theme/gradient)
 - Workout sessions, scores, and exercise results
-- App preferences (difficulty, favorites, workout length settings, etc.)
+- Achievement progress
+- Weekly goal settings and history
+- Onboarding assessment results (self-reported cognitive preferences and initial goals)
+- Training program enrollment and progress (active program, completed weeks, session difficulty)
+- Notification preferences (enabled/disabled, time, frequency)
+- App preferences (difficulty, favorites, workout length settings, home section order, etc.)
 
 **We do not operate backend servers for this app.** Your personal workout data is **not transmitted to us**, not uploaded to our servers, and not synced to the cloud by the app itself.
 
@@ -36,6 +41,10 @@ AllegraMente is designed to work **fully offline**. Your data is stored **only o
 - We do not access your contacts, photo library, camera, or microphone for app functionality.
 - We do not embed advertising SDKs, marketing analytics, or behavioral tracking SDKs in the app.
 - We do not sell your personal data.
+
+### Notifications
+
+AllegraMente may request permission to send you **local notifications** (e.g., workout reminders, streak protection alerts). These notifications are generated entirely on your device — no data is sent to any server to deliver them. You can enable or disable notifications at any time from the app's Settings screen or from your device's Android notification settings.
 
 ### Permissions
 
@@ -72,11 +81,16 @@ AllegraMente (“noi”) rispetta la tua privacy. La presente **informativa spec
 
 ### Dati memorizzati sul dispositivo
 
-AllegraMente è pensata per funzionare **completamente offline**. I tuoi dati sono memorizzati **solo sul dispositivo**, in archiviazione locale (**SQLite**, tramite la libreria Drift):
+AllegraMente è pensata per funzionare **completamente offline**. I tuoi dati sono memorizzati **solo sul dispositivo**, in archiviazione locale (**SQLite** tramite la libreria Drift e **SharedPreferences** del dispositivo):
 
-- Dati di profilo inseriti dall’utente (es. nome e preferenze sull’avatar)
+- Dati di profilo inseriti dall’utente (nome, avatar, tema/gradiente)
 - Sessioni di allenamento, punteggi e risultati degli esercizi
-- Preferenze dell’app (difficoltà, preferiti, lunghezza allenamenti, ecc.)
+- Progressi degli achievement
+- Impostazioni e storico obiettivi settimanali
+- Risultato dell’onboarding (preferenze cognitive auto-dichiarate e obiettivi iniziali)
+- Iscrizione e progressi nei Programmi Strutturati (programma attivo, settimane completate, difficoltà sessioni)
+- Preferenze notifiche (attivate/disattivate, orario, frequenza)
+- Preferenze dell’app (difficoltà, preferiti, lunghezza allenamenti, ordine sezioni home, ecc.)
 
 **Non gestiamo server applicativi** per raccogliere questi dati: le informazioni di allenamento **non ci vengono trasmesse**, non vengono caricate su nostri sistemi e l’app **non le sincronizza** su cloud di propria iniziativa.
 
@@ -87,6 +101,10 @@ AllegraMente è pensata per funzionare **completamente offline**. I tuoi dati so
 - Non accediamo a contatti, rullino fotografico, fotocamera o microfono per il funzionamento dell’app.
 - Non integriamo SDK pubblicitari, né analytics di marketing o tracciamento comportamentale.
 - Non vendiamo i tuoi dati personali.
+
+### Notifiche
+
+AllegraMente può richiedere il permesso di inviarti **notifiche locali** (es. promemoria per gli allenamenti, avvisi di protezione serie). Queste notifiche vengono generate interamente sul tuo dispositivo — nessun dato viene inviato a server esterni per consegnarle. Puoi abilitare o disabilitare le notifiche in qualsiasi momento dalla schermata Impostazioni dell’app o dalle impostazioni notifiche Android del dispositivo.
 
 ### Permessi
 
@@ -123,11 +141,16 @@ AllegraMente (“nosotros”) respeta tu privacidad. Esta política **específic
 
 ### Información almacenada en el dispositivo
 
-AllegraMente está pensada para funcionar **totalmente sin conexión**. Tus datos se guardan **solo en el dispositivo**, en almacenamiento local (**SQLite** mediante la librería Drift):
+AllegraMente está pensada para funcionar **totalmente sin conexión**. Tus datos se guardan **solo en el dispositivo**, en almacenamiento local (**SQLite** mediante la librería Drift y **SharedPreferences** del dispositivo):
 
-- Información de perfil que introduces (nombre visible, avatar, etc.)
+- Información de perfil que introduces (nombre visible, avatar, tema/degradado)
 - Sesiones de entrenamiento, puntuaciones y resultados de ejercicios
-- Preferencias de la app (dificultad, favoritos, duración del entrenamiento, etc.)
+- Progreso de logros
+- Configuración e historial de objetivos semanales
+- Resultado del proceso de incorporación (preferencias cognitivas autodeclaradas y objetivos iniciales)
+- Inscripción y progreso en Programas Estructurados (programa activo, semanas completadas, dificultad de sesiones)
+- Preferencias de notificaciones (activadas/desactivadas, horario, frecuencia)
+- Preferencias de la app (dificultad, favoritos, duración del entrenamiento, orden de secciones en inicio, etc.)
 
 **No operamos servidores de aplicación** para recoger estos datos: la información de entrenamiento **no nos es transmitida**, no se sube a nuestros sistemas y la app **no sincroniza** esos datos con la nube por iniciativa propia.
 
@@ -138,6 +161,10 @@ AllegraMente está pensada para funcionar **totalmente sin conexión**. Tus dato
 - No accedemos a contactos, carrete fotográfico, cámara ni micrófono para el funcionamiento de la app.
 - No integramos SDK publicitarios ni analíticos de marketing o seguimiento conductual.
 - No vendemos tus datos personales.
+
+### Notificaciones
+
+AllegraMente puede solicitar permiso para enviarte **notificaciones locales** (p. ej., recordatorios de entrenamiento, alertas de protección de racha). Estas notificaciones se generan íntegramente en tu dispositivo — no se envía ningún dato a servidores externos para entregarlas. Puedes activar o desactivar las notificaciones en cualquier momento desde la pantalla de Ajustes de la app o desde los ajustes de notificaciones Android de tu dispositivo.
 
 ### Permisos
 
@@ -174,11 +201,16 @@ AllegraMente (« nous ») respecte votre vie privée. La présente politique **s
 
 ### Données stockées sur l’appareil
 
-AllegraMente est conçue pour fonctionner **entièrement hors ligne**. Vos données sont enregistrées **uniquement sur l’appareil**, en stockage local (**SQLite** via la bibliothèque Drift) :
+AllegraMente est conçue pour fonctionner **entièrement hors ligne**. Vos données sont enregistrées **uniquement sur l’appareil**, en stockage local (**SQLite** via la bibliothèque Drift et **SharedPreferences** de l’appareil) :
 
-- Informations de profil que vous saisissez (nom affiché, préférences d’avatar, etc.)
+- Informations de profil que vous saisissez (nom affiché, avatar, thème/dégradé)
 - Sessions d’entraînement, scores et résultats d’exercices
-- Préférences de l’application (difficulté, favoris, longueur des séances, etc.)
+- Progression des succès
+- Paramètres et historique des objectifs hebdomadaires
+- Résultat de l’évaluation initiale (préférences cognitives déclarées et objectifs de départ)
+- Inscription et progression dans les Programmes Structurés (programme actif, semaines complétées, difficulté des séances)
+- Préférences de notifications (activées/désactivées, horaire, fréquence)
+- Préférences de l’application (difficulté, favoris, longueur des séances, ordre des sections d’accueil, etc.)
 
 **Nous n’exploitons pas de serveurs d’application** pour collecter ces données : les informations d’entraînement **ne nous sont pas transmises**, ne sont pas téléversées vers nos systèmes et l’application **ne les synchronise pas** vers le cloud de sa propre initiative.
 
@@ -189,6 +221,10 @@ AllegraMente est conçue pour fonctionner **entièrement hors ligne**. Vos donn�
 - Nous n’accédons pas aux contacts, à la photothèque, à l’appareil photo ou au micro pour le fonctionnement de l’app.
 - Nous n’intégrons pas de SDK publicitaires ni d’analytique marketing ou de suivi comportemental.
 - Nous ne vendons pas vos données personnelles.
+
+### Notifications
+
+AllegraMente peut demander la permission de vous envoyer des **notifications locales** (p. ex. des rappels d’entraînement, des alertes de protection de série). Ces notifications sont générées entièrement sur votre appareil — aucune donnée n’est envoyée à un serveur externe pour les délivrer. Vous pouvez activer ou désactiver les notifications à tout moment depuis l’écran Paramètres de l’application ou depuis les paramètres de notifications Android de votre appareil.
 
 ### Autorisations
 
@@ -225,11 +261,16 @@ AllegraMente („wir“) respektiert Ihre Privatsphäre. Diese **Android-spezifi
 
 ### Daten auf dem Gerät
 
-AllegraMente ist für den **vollständig offline** gedacht. Ihre Daten werden **nur auf dem Gerät** gespeichert, lokal (**SQLite** über die Drift-Bibliothek):
+AllegraMente ist für den **vollständig offline** gedacht. Ihre Daten werden **nur auf dem Gerät** gespeichert, lokal (**SQLite** über die Drift-Bibliothek und **SharedPreferences** des Geräts):
 
-- Von Ihnen eingegebene Profildaten (Anzeigename, Avatar usw.)
+- Von Ihnen eingegebene Profildaten (Anzeigename, Avatar, Design/Farbverlauf)
 - Trainingseinheiten, Punkte und Übungsergebnisse
-- App-Einstellungen (Schwierigkeit, Favoriten, Trainingslänge usw.)
+- Erfolgsfortschritt
+- Einstellungen und Verlauf der Wochenziele
+- Ergebnis der Ersteinschätzung (selbst angegebene kognitive Präferenzen und Ausgangsziele)
+- Anmeldung und Fortschritt in Strukturierten Programmen (aktives Programm, abgeschlossene Wochen, Sitzungsschwierigkeit)
+- Benachrichtigungseinstellungen (aktiviert/deaktiviert, Uhrzeit, Häufigkeit)
+- App-Einstellungen (Schwierigkeit, Favoriten, Trainingslänge, Reihenfolge der Startseiten-Abschnitte usw.)
 
 **Wir betreiben keine Anwendungsserver**, um diese Daten zu sammeln: Trainingsdaten **werden uns nicht übermittelt**, nicht auf unsere Systeme hochgeladen und von der App **nicht eigenständig** in die Cloud synchronisiert.
 
@@ -240,6 +281,10 @@ AllegraMente ist für den **vollständig offline** gedacht. Ihre Daten werden **
 - Wir greifen nicht auf Kontakte, Fotomediathek, Kamera oder Mikrofon für die App-Funktion zu.
 - Wir binden keine Werbe-SDKs, Marketing-Analytics oder verhaltensbasiertes Tracking ein.
 - Wir verkaufen keine personenbezogenen Daten.
+
+### Benachrichtigungen
+
+AllegraMente kann um Erlaubnis bitten, Ihnen **lokale Benachrichtigungen** zu senden (z. B. Trainingserinnerungen, Serien-Schutzhinweise). Diese Benachrichtigungen werden vollständig auf Ihrem Gerät erzeugt — es werden keine Daten an externe Server übertragen, um sie zuzustellen. Sie können Benachrichtigungen jederzeit über den Einstellungsbildschirm der App oder über die Android-Benachrichtigungseinstellungen Ihres Geräts aktivieren oder deaktivieren.
 
 ### Berechtigungen
 
